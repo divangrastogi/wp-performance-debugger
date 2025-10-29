@@ -1,0 +1,302 @@
+# Copyright (C) 2024 WP Performance Debugger
+# This file is distributed under the same license as the WP Performance Debugger package.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Performance Debugger 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/yourusername/wp-performance-debugger/issues\n"
+"POT-Creation-Date: 2024-01-01 12:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "WP Performance Debugger"
+msgstr ""
+
+msgid "Analyze WordPress site performance, identify bottlenecks causing slow page loads, and provide automated fixes."
+msgstr ""
+
+msgid "Performance Debugger"
+msgstr ""
+
+msgid "Scanning..."
+msgstr ""
+
+msgid "Scan Complete"
+msgstr ""
+
+msgid "Applying Fix..."
+msgstr ""
+
+msgid "Fix Applied"
+msgstr ""
+
+msgid "Error"
+msgstr ""
+
+msgid "Scan Now"
+msgstr ""
+
+msgid "Download Report"
+msgstr ""
+
+msgid "Performance Score"
+msgstr ""
+
+msgid "Load Time"
+msgstr ""
+
+msgid "DB Queries"
+msgstr ""
+
+msgid "Memory Usage"
+msgstr ""
+
+msgid "Query Time"
+msgstr ""
+
+msgid "Issues Found"
+msgstr ""
+
+msgid "Available Fixes"
+msgstr ""
+
+msgid "Recent Scans"
+msgstr ""
+
+msgid "No scan data available. Click \"Scan Now\" to start."
+msgstr ""
+
+msgid "No issues found!"
+msgstr ""
+
+msgid "Run a scan to see available fixes."
+msgstr ""
+
+msgid "Page load time is %.2f seconds, which is too slow."
+msgstr ""
+
+msgid "Consider optimizing images, enabling caching, and reducing database queries."
+msgstr ""
+
+msgid "Page load time is %.2f seconds, could be faster."
+msgstr ""
+
+msgid "Enable caching and optimize assets."
+msgstr ""
+
+msgid "Found %d slow database queries (>%dms)"
+msgstr ""
+
+msgid "Review slow queries and consider adding database indexes or optimizing query structure."
+msgstr ""
+
+msgid "Found %d duplicate database queries"
+msgstr ""
+
+msgid "Consider caching results or optimizing code to avoid duplicate queries."
+msgstr ""
+
+msgid "Potential missing database indexes detected"
+msgstr ""
+
+msgid "Consider adding indexes on frequently queried columns."
+msgstr ""
+
+msgid "High number of database queries: %d"
+msgstr ""
+
+msgid "Consider implementing caching or optimizing database queries."
+msgstr ""
+
+msgid "Found %d large images (>500KB)"
+msgstr ""
+
+msgid "Compress images or use WebP format to reduce file sizes."
+msgstr ""
+
+msgid "Found %d potentially unminified CSS/JS files"
+msgstr ""
+
+msgid "Minify CSS and JavaScript files to reduce load times."
+msgstr ""
+
+msgid "Render-blocking CSS/JS resources detected"
+msgstr ""
+
+msgid "Defer JavaScript loading and inline critical CSS."
+msgstr ""
+
+msgid "Found %d potentially unused CSS/JS files"
+msgstr ""
+
+msgid "Remove unused CSS and JavaScript files."
+msgstr ""
+
+msgid "Slow plugin loading time: %.2f seconds"
+msgstr ""
+
+msgid "Consider deactivating unused plugins or optimizing plugin code."
+msgstr ""
+
+msgid "Found %d inactive plugins"
+msgstr ""
+
+msgid "Deactivate unused plugins to improve performance."
+msgstr ""
+
+msgid "Found %d plugins with potential performance issues"
+msgstr ""
+
+msgid "Review and consider replacing or optimizing these plugins."
+msgstr ""
+
+msgid "High number of active plugins: %d"
+msgstr ""
+
+msgid "Consider consolidating functionality or deactivating unnecessary plugins."
+msgstr ""
+
+msgid "PHP version %s is outdated"
+msgstr ""
+
+msgid "Upgrade to PHP 7.4 or higher for better performance."
+msgstr ""
+
+msgid "PHP memory limit is low: %s"
+msgstr ""
+
+msgid "Increase PHP memory limit to at least 128MB."
+msgstr ""
+
+msgid "PHP max execution time is low: %d seconds"
+msgstr ""
+
+msgid "Increase max execution time to at least 30 seconds."
+msgstr ""
+
+msgid "Object caching is not configured"
+msgstr ""
+
+msgid "Consider installing Redis, Memcached, or another persistent object cache."
+msgstr ""
+
+msgid "Page caching is not enabled"
+msgstr ""
+
+msgid "Enable page caching with a plugin like WP Super Cache or W3 Total Cache."
+msgstr ""
+
+msgid "Browser caching is not configured"
+msgstr ""
+
+msgid "Install and configure a caching plugin to enable browser caching."
+msgstr ""
+
+msgid "High memory usage: %.2f MB"
+msgstr ""
+
+msgid "Consider increasing PHP memory limit or optimizing code."
+msgstr ""
+
+msgid "Enable Object Caching"
+msgstr ""
+
+msgid "Enable WordPress object caching for improved performance."
+msgstr ""
+
+msgid "Defer JavaScript Loading"
+msgstr ""
+
+msgid "Defer non-critical JavaScript to improve page load speed."
+msgstr ""
+
+msgid "Enable Lazy Loading for Images"
+msgstr ""
+
+msgid "Enable native lazy loading for images."
+msgstr ""
+
+msgid "Clean Database"
+msgstr ""
+
+msgid "Remove post revisions, spam comments, and expired transients."
+msgstr ""
+
+msgid "Reduce Heartbeat Frequency"
+msgstr ""
+
+msgid "Reduce WordPress heartbeat API frequency to improve performance."
+msgstr ""
+
+msgid "Generated on %s for %s"
+msgstr ""
+
+msgid "Performance Metrics"
+msgstr ""
+
+msgid "Recommendations"
+msgstr ""
+
+msgid "Historical Performance Data"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Page"
+msgstr ""
+
+msgid "Queries"
+msgstr ""
+
+msgid "Issues"
+msgstr ""
+
+msgid "No historical data available."
+msgstr ""
+
+msgid "WP Performance Debugger Report"
+msgstr ""
+
+msgid "Optimize Load Time"
+msgstr ""
+
+msgid "Your page is loading slowly. Consider enabling caching, optimizing images, and reducing server response time."
+msgstr ""
+
+msgid "Reduce Database Queries"
+msgstr ""
+
+msgid "High number of database queries detected. Implement caching and optimize database queries."
+msgstr ""
+
+msgid "Address Critical Issues"
+msgstr ""
+
+msgid "Critical performance issues found. Address them immediately to improve site performance."
+msgstr ""
+
+msgid "%d old post revisions deleted"
+msgstr ""
+
+msgid "%d spam comments deleted"
+msgstr ""
+
+msgid "%d expired transients deleted"
+msgstr ""
+
+msgid "Database cleanup completed."
+msgstr ""
+
+msgid "JavaScript deferring has been enabled."
+msgstr ""
+
+msgid "Lazy loading has been enabled for images."
+msgstr ""
+
+msgid "Heartbeat frequency has been reduced."
+msgstr ""
